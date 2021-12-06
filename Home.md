@@ -84,7 +84,7 @@ Username
 Password		
 
  
-# Reusable Codes
+# 6. Reusable Codes
 Dokumentasikan seluruh reusable code dalam project bila ada.
 
 ## 6.1. Modul A
@@ -93,7 +93,6 @@ Modul ini digunakan untuk mengimplementasikan dsb
 Modul ini terdiri dari class bernama 
 
 ### 6.1.2. How to Use
-
 
 # 7. Other Notes
 Notes lain yang perlu dicatat dalam project yang ada.
