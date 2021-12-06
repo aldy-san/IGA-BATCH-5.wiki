@@ -21,7 +21,6 @@ Pada game ini akan diimplementasikan fitur-fitur berikut:
 * Unlock Resource
 * Unlock Achievement
 
- 
 # 2. Technical Overview
 ## 2.1. Target System Requirements
 Platform/OS: Android 4.4 API level 19
@@ -60,11 +59,7 @@ Pada TapArea yang dibuat diberi script atau fungsi OnPointerDown yang terdapat p
 # 4. Technical Design
 ## 4.1. Class Diagram
  
-
-
 ## 4.2. Activity Diagram
-
- 
  
 # 5. Administrative Data
 ## 5.1. Server
