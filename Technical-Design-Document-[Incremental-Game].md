@@ -22,8 +22,8 @@ Pada game ini akan diimplementasikan fitur-fitur berikut:
 
 # 2. Technical Overview
 ## 2.1. Target System Requirements
-Platform/OS: Android 4.4 API level 19
-RAM: 1 GB
+* Platform/OS: Android 4.4 API level 19
+* RAM: 1 GB
 
 ## 2.2. Tools Used
 | Users	      | Tool	    | Use	  |
@@ -47,42 +47,47 @@ Type	Description
 | ----------- | ----------- |
 | Platform    | Android Mobile |
 | Programming Language | C# |
- 
-3	Technical Feature
-3.1	Mendeteksi Gesture Tap Pemain
+
+# 3. Technical Feature
+## 3.1. Mendeteksi Gesture Tap Pemain
 
 Pada fitur ini kita memerlukan input gesture tap dari pemain untuk menambahkan resource saat ada gesture tap yang dilakukan selain menambah resource kita juga memerlukan posisi dari tap tersebut untuk menampilkan text berapa koin yang didapat setiap tap.
-3.1.1	Implementation 1 - IPointerDownHandler
+### 3.1.1. Implementation 1 - IPointerDownHandler
 Pada TapArea yang dibuat diberi script atau fungsi OnPointerDown yang terdapat pada IPointerDownHandler sehingga hanya akan mendeteksi tap tangan pemain sekali saja pada saat jari pertama kali menyentuh TapArea
  
 # 4. Technical Design
 ## 4.1. Class Diagram
- 
+![Class Diagram](https://user-images.githubusercontent.com/62383263/144784457-89f695cd-2e02-4c78-9bb2-2c3d538d30be.jpeg)
 ## 4.2. Activity Diagram
- 
+![Activity diagram](https://user-images.githubusercontent.com/62383263/144784472-660889ff-2ac7-4d29-ac81-74626b534f77.jpeg)
+
 # 5. Administrative Data
 ## 5.1. Server
-Item	Value	Note
-Host IP		
-Domain name		
-Username		
-Password		
-5.2	Database
-Item	Value	Note
-Host IP		
-Domain name		
-Server username		
-Sserver password		
-DB username		
-DB password		
-5.3	Other
-Item	Value	Note
-Google store account		
-Apple developer id		
-Username		
-Password		
+| Item	      | Value       | Note        |
+| ----------- | ----------- | ----------- |
+|Host IP      |             |             |	
+|Domain name  |             |             |	
+|Username     |             |             |		
+|Password     |             |             |
 
- 
+## 5.2. Database
+| Item	      | Value       | Note        |
+| ----------- | ----------- | ----------- |
+| Host IP     |             |             |	
+| Domain name |             |             |		
+| Server username     |             |             |	
+| server password     |             |             |		
+| DB username     |             |             |	
+| DB password     |             |             |	
+	
+## 5.3.	Other
+| Item	      | Value       | Note        |
+| ----------- | ----------- | ----------- |
+Google store account |             |             |		
+Apple developer id |             |             |		
+Username |             |             |		
+Password|             |             |			
+
 # 6. Reusable Codes
 Dokumentasikan seluruh reusable code dalam project bila ada.
 
