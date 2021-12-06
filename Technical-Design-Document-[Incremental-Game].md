@@ -1,6 +1,5 @@
-# Technical Design Document [Incremental Game]
+# Content version history
 
-Content version history
 | Time	      | Ver	    | Author	  | Changes/improvement |
 | ----------- | ----------- | ----------- | -----------         |
 | 15-08-2021  | 0.0	    | Aldi	  | Initial Document    |
